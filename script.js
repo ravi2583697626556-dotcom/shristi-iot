@@ -4,7 +4,7 @@ const flower=(c,n=8)=>`<svg viewBox="-50 -50 100 100">${Array.from({length:n},(_
 const photos=[
  {f:"photo1.png",c:"Lights on, hair flip",a:"Shristi flipping her hair in front of fairy lights"},
  {f:"photo2.png",c:"Black and gold night",a:"Shristi at her birthday setup with balloons and cake"},
- {f:"photo4.png",c:"King of the cocoon",a:"Shristi sitting in a woven pod chair"},
+ {f:"photo4.png",c:"Queen of the cocoon",a:"Shristi sitting in a woven pod chair"},
  {f:"photo3.png",c:"A rose for the birthday girl",a:"Shristi smiling and holding a red rose"},
  {f:"photo6.png",c:"Blue hour",a:"Shristi in a blue dress with fairy lights"},
  {f:"photo5.png",c:"Looking up",a:"Shristi in a maroon top against a grey wall"}];
