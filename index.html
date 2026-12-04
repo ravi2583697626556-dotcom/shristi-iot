@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Shristi</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Caveat:wght@600&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<audio id="bgm" src="a.mp3" loop preload="auto"></audio>
+<button id="music" type="button" hidden aria-label="Play music">🎵</button>
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="cur l"></div><div class="cur r"></div>
+  <div id="lbal" aria-hidden="true"></div>
+  <div class="ld">
+    <p class="hb">Happy Birthday</p>
+    <div class="nm" id="nm">Shristi</div>
+    <div class="bar"><div id="bar"></div></div>
+    <div class="n" id="n">0%</div>
+    <small id="msg">Blowing up balloons…</small>
+  </div>
+</div>
+<canvas id="cf" aria-hidden="true"></canvas>
+
+<main>
+  <header class="hero">
+    <div class="hbg" aria-hidden="true"></div>
+    <div class="collage">
+      <div class="cc a"><img src="images/photo6.png" alt="Shristi in a blue dress"></div>
+      <div class="cc c"><img src="images/photo3.png" alt="Shristi holding a red rose"></div>
+      <div class="cc b"><img id="hero-img" src="images/photo1.png" alt="Shristi flipping her hair in front of fairy lights"></div>
+    </div>
+    <div class="hero-copy">
+      <p class="script">Happy Birthday</p>
+      <h1 aria-label="Shristi" id="name"></h1>
+      <p class="cue">Scroll down. There’s a party waiting.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="t">Little moments of you</h2>
+    <p class="sub">Tap any photo to see it bigger.</p>
+    <div id="story"></div>
+  </section>
+
+  <section class="strip" aria-label="Photo film strip"><div><img src="images/photo1.png" alt=""><img src="images/photo2.png" alt=""><img src="images/photo3.png" alt=""><img src="images/photo4.png" alt=""><img src="images/photo5.png" alt=""><img src="images/photo6.png" alt=""><img src="images/photo1.png" alt=""><img src="images/photo2.png" alt=""><img src="images/photo3.png" alt=""><img src="images/photo4.png" alt=""><img src="images/photo5.png" alt=""><img src="images/photo6.png" alt=""></div></section>
+
+  <section>
+    <h2 class="t">The party album</h2>
+    <p class="sub">Every picture, every smile.</p>
+    <div class="mos" id="mos"></div>
+  </section>
+
+  <section>
+    <h2 class="t">Why we love you</h2>
+    <p class="sub">Just a few of the reasons.</p>
+    <div class="rs" id="rs"></div>
+  </section>
+
+  <section class="wishbox">
+    <h2 class="t">Now make your own</h2>
+    <p class="sub" style="margin-inline:auto">Make a wish, then blow out the candles.</p>
+    <div class="cake" id="cake">
+      <button type="button" aria-label="Blow out the candles"><svg viewBox="0 0 230 230">
+        <g id="cd"><rect x="67" y="52" width="6" height="30" rx="2" fill="#fff4dc"/><rect x="67" y="62" width="6" height="4" fill="#ff8fb1"/><path class="fm" d="M70 30 C78 42 76 50 70 50 C64 50 62 42 70 30Z" fill="#ffd36a" style="filter:drop-shadow(0 0 8px #ffb347)"/><circle class="sm" cx="70" cy="40" r="5" fill="#ccc"/><rect x="89" y="52" width="6" height="30" rx="2" fill="#fff4dc"/><rect x="89" y="62" width="6" height="4" fill="#ff8fb1"/><path class="fm" d="M92 30 C100 42 98 50 92 50 C86 50 84 42 92 30Z" fill="#ffd36a" style="filter:drop-shadow(0 0 8px #ffb347)"/><circle class="sm" cx="92" cy="40" r="5" fill="#ccc"/><rect x="112" y="52" width="6" height="30" rx="2" fill="#fff4dc"/><rect x="112" y="62" width="6" height="4" fill="#ff8fb1"/><path class="fm" d="M115 30 C123 42 121 50 115 50 C109 50 107 42 115 30Z" fill="#ffd36a" style="filter:drop-shadow(0 0 8px #ffb347)"/><circle class="sm" cx="115" cy="40" r="5" fill="#ccc"/><rect x="135" y="52" width="6" height="30" rx="2" fill="#fff4dc"/><rect x="135" y="62" width="6" height="4" fill="#ff8fb1"/><path class="fm" d="M138 30 C146 42 144 50 138 50 C132 50 130 42 138 30Z" fill="#ffd36a" style="filter:drop-shadow(0 0 8px #ffb347)"/><circle class="sm" cx="138" cy="40" r="5" fill="#ccc"/><rect x="157" y="52" width="6" height="30" rx="2" fill="#fff4dc"/><rect x="157" y="62" width="6" height="4" fill="#ff8fb1"/><path class="fm" d="M160 30 C168 42 166 50 160 50 C154 50 152 42 160 30Z" fill="#ffd36a" style="filter:drop-shadow(0 0 8px #ffb347)"/><circle class="sm" cx="160" cy="40" r="5" fill="#ccc"/></g>
+        <rect x="55" y="82" width="120" height="42" rx="8" fill="#ff8fb1"/><path d="M55 90q10 16 20 0t20 0 20 0 20 0 20 0 20 0v-4H55z" fill="#fff4dc"/>
+        <rect x="35" y="124" width="160" height="46" rx="8" fill="#e0457b"/><path d="M35 132q10 18 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0v-4H35z" fill="#fff4dc"/>
+        <rect x="15" y="170" width="200" height="50" rx="9" fill="#9b2260"/><path d="M15 178q10 18 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0v-4H15z" fill="#f0bd4f"/>
+        <g fill="#fff4dc"><circle cx="45" cy="150" r="3"/><circle cx="85" cy="152" r="3"/><circle cx="145" cy="150" r="3"/><circle cx="185" cy="152" r="3"/><circle cx="40" cy="203" r="3"/><circle cx="100" cy="205" r="3"/><circle cx="160" cy="203" r="3"/></g>
+        <ellipse cx="115" cy="224" rx="115" ry="5" fill="rgba(0,0,0,.3)"/>
+      </svg></button>
+    </div>
+    <p class="count" id="hint">Tap the candles</p>
+  </section>
+</main>
+<footer>Happy Birthday, Shristi. Keep shining.</footer>
+
+<div class="petals" id="petals" aria-hidden="true"></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">✕</button><button class="p" aria-label="Previous">‹</button><button class="nx" aria-label="Next">›</button>
+  <div><img id="lbi" alt=""><p id="lbc"></p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
